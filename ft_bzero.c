@@ -6,7 +6,7 @@
 /*   By: maouinat <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 21:10:15 by maouinat          #+#    #+#             */
-/*   Updated: 2025/10/21 21:17:28 by maouinat         ###   ########.fr       */
+/*   Updated: 2025/10/23 22:56:17 by maouinat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ void	ft_bzero(void *s, size_t n)
 {
 	unsigned char	*p;
 
-	p = (unsigned char *)s;
+	p = s;
 	while (n > 0)
 	{
 		*p = 0;

@@ -6,28 +6,28 @@
 /*   By: maouinat <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/14 11:22:09 by maouinat          #+#    #+#             */
-/*   Updated: 2025/10/20 10:05:06 by maouinat         ###   ########.fr       */
+/*   Updated: 2025/10/23 23:13:53 by maouinat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
+char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	size_t	i;
 	size_t	j;
 
 	i = 0;
-	if (*needle == '\0')
-		return ((char *)haystack);
-	while (haystack[i] && i < len)
+	if (*little == '\0')
+		return ((char *)big);
+	while (big[i] && i < len)
 	{
 		j = 0;
-		while (haystack[i + j] && needle[j]
-			&& haystack[i + j] == needle[j] && (i + j) < len)
+		while (big[i + j] && little[j]
+			&& big[i + j] == little[j] && (i + j) < len)
 			j++;
-		if (needle[j] == '\0')
-			return ((char *)&haystack[i]);
+		if (little[j] == '\0')
+			return ((char *)&big[i]);
 		i++;
 	}
 	return (NULL);
