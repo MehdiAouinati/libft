@@ -6,7 +6,7 @@
 /*   By: maouinat <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 12:36:16 by maouinat          #+#    #+#             */
-/*   Updated: 2025/10/22 14:26:41 by maouinat         ###   ########.fr       */
+/*   Updated: 2025/10/23 22:38:42 by maouinat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -112,7 +112,7 @@ char	**ft_split(char const *s, char c)
 		arr = malloc(sizeof(char *));
 		if (!arr)
 			return (NULL);
-		arr[0] = '\0';
+		arr = NULL;
 		return (arr);
 	}
 	return (ft_split_fill(s, c, j, i));
