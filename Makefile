@@ -30,4 +30,4 @@ re:
 bonus:	$(BNSOBJS) $(OBJS)
 	ar -rcs $(NAME) $(OBJS)  $(BNSOBJS)
 
-.PHONY: clean fclean re all
+.PHONY: all clean fclean re bonus 
